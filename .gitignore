@@ -1,0 +1,22 @@
+# Dataset
+Kimages/
+Kimages.tar
+
+# Generated FITS images
+*.fits
+
+# Montage output directories
+Kprojdir/
+diffdir/
+corrdir/
+Kprojdir_condor/
+
+# Generated logs and temporary files
+logs/
+*.log
+*.out
+*.err
+
+# System files
+.DS_Store
+._*
